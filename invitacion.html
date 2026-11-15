@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#481a6c" />
+  <title>Invitación Sofía - ¡Mi Primer Añito!</title>
+
+  <!-- Google Fonts: Lobster Two, Oleo Script, Nunito & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,700;1,700&amp;family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,800;1,900&amp;family=Oleo+Script:wght@700&amp;family=Outfit:wght@500;600;700;800;900&amp;display=swap"
+    rel="stylesheet" />
+
+  <!-- Hojas de Estilos Modulares (Sin dependencias de CDN externos) -->
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/envelope.css" />
+  <link rel="stylesheet" href="css/invitation.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ====================================================================
+       CONTENEDOR PRINCIPAL DE LA INVITACIÓN INFANTIL (SOFÍA - 1ER AÑITO)
+       ==================================================================== -->
+  <main class="main-invitation-container" role="main">
+
+    <!-- Resplandor y nubes de humo ambientales del fondo -->
+    <div class="bg-glow-top" aria-hidden="true"></div>
+    <div class="ambient-smoke-layer" aria-hidden="true">
+      <div class="ambient-cloud cloud-1"></div>
+      <div class="ambient-cloud cloud-2"></div>
+      <div class="ambient-cloud cloud-3"></div>
+      <div class="ambient-cloud cloud-4"></div>
+      <div class="ambient-cloud cloud-5"></div>
+      <div class="ambient-cloud cloud-6"></div>
+      <div class="ambient-cloud cloud-7"></div>
+    </div>
+
+    <!-- Estrellas (lilas y blancas) y Corazones (lilas, rosados y blancos) flotando de fondo sin tapar letras -->
+    <div class="floating-bg-decor" aria-hidden="true">
+      <!-- Zona 1: Hero Superior -->
+      <span class="bg-float-item star-white pos-1">✦</span>
+      <span class="bg-float-item heart-pink pos-2">♥</span>
+      <span class="bg-float-item star-lilac pos-3">★</span>
+      <span class="bg-float-item heart-white pos-4">♡</span>
+      <span class="bg-float-item heart-lilac pos-5">♥</span>
+      <span class="bg-float-item star-white pos-6">★</span>
+
+      <!-- Zona 2: Sobre Rosa Abierto -->
+      <span class="bg-float-item heart-pink pos-7">♡</span>
+      <span class="bg-float-item star-lilac pos-8">✦</span>
+      <span class="bg-float-item star-white pos-9">✦</span>
+      <span class="bg-float-item heart-white pos-10">♡</span>
+      <span class="bg-float-item heart-lilac pos-11">♥</span>
+      <span class="bg-float-item star-lilac pos-12">★</span>
+
+      <!-- Zona 3: Calendario y Cuenta Regresiva -->
+      <span class="bg-float-item star-white pos-13">★</span>
+      <span class="bg-float-item heart-pink pos-14">♥</span>
+      <span class="bg-float-item star-lilac pos-15">✦</span>
+      <span class="bg-float-item heart-white pos-16">♥</span>
+      <span class="bg-float-item heart-lilac pos-17">♡</span>
+      <span class="bg-float-item star-white pos-18">✦</span>
+
+      <!-- Zona 4: Hora, Lugar y Gatito -->
+      <span class="bg-float-item heart-pink pos-19">♡</span>
+      <span class="bg-float-item star-lilac pos-20">★</span>
+      <span class="bg-float-item star-white pos-21">✦</span>
+      <span class="bg-float-item heart-white pos-22">♡</span>
+      <span class="bg-float-item heart-lilac pos-23">♥</span>
+      <span class="bg-float-item star-lilac pos-24">✦</span>
+
+      <!-- Zona 5: RSVP, Mis Papás y Micrófonos -->
+      <span class="bg-float-item star-white pos-25">★</span>
+      <span class="bg-float-item heart-pink pos-26">♥</span>
+      <span class="bg-float-item heart-white pos-27">♡</span>
+      <span class="bg-float-item star-lilac pos-28">★</span>
+    </div>
+
+    <!-- 1. SECCIÓN HERO: K-POP TRIO, CORONA, "SOFÍA" Y CINTA -->
+    <section class="hero-section" data-purpose="hero-header">
+      <div class="hero-kpop-wrapper">
+        <span class="hero-sparkle left-star animate-gentle-pulse" aria-hidden="true">★</span>
+        <span class="hero-sparkle right-star animate-gentle-pulse" aria-hidden="true">✦</span>
+        <!-- Humo difuminado tipo nube detrás y en la base del trío K-Pop -->
+        <div class="drawing-smoke-aura kpop-aura" aria-hidden="true"></div>
+        <img src="img/k_pop_1.png" alt="Trío de chicas K-Pop" class="hero-kpop-img" />
+        <div class="drawing-cloud-smoke kpop-smoke" aria-hidden="true">
+          <span class="smoke-puff puff-left"></span>
+          <span class="smoke-puff puff-center"></span>
+          <span class="smoke-puff puff-right"></span>
+          <span class="smoke-puff puff-bottom-glow"></span>
+        </div>
+      </div>
+
+      <div class="hero-title-block">
+        <!-- Corona Rosa con Contorno Blanco -->
+        <div class="crown-badge" aria-hidden="true">
+          <svg class="crown-svg" viewBox="0 0 64 46" fill="none">
+            <path d="M10 38L5 14L21 26L32 8L43 26L59 14L54 38H10Z" fill="#ea528e" stroke="#ffffff" stroke-width="4.2"
+              stroke-linejoin="round" />
+            <path d="M12 42H52" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+            <circle cx="5" cy="11" r="3.5" fill="#ea528e" stroke="#ffffff" stroke-width="2.5" />
+            <circle cx="32" cy="5" r="4" fill="#ea528e" stroke="#ffffff" stroke-width="2.5" />
+            <circle cx="59" cy="11" r="3.5" fill="#ea528e" stroke="#ffffff" stroke-width="2.5" />
+          </svg>
+        </div>
+
+        <!-- Nombre "Sofía" con estrellas laterales -->
+        <div class="name-row">
+          <svg class="name-side-star" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 2L14.9 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.1 8.6L12 2Z"
+              fill="#f9a8d4" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+          </svg>
+          <h1 class="kid-name-title">Sofía</h1>
+          <svg class="name-side-star" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 2L14.9 8.6L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.1 8.6L12 2Z"
+              fill="#f9a8d4" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <!-- Cinta 3D "¡Mi primer añito!" -->
+        <div class="ribbon-wrapper">
+          <div class="ribbon-tail left" aria-hidden="true"></div>
+          <div class="banner-ribbon">
+            <span class="ribbon-heart" aria-hidden="true">♡</span>
+            <p class="ribbon-text">¡Mi primer añito!</p>
+            <span class="ribbon-heart" aria-hidden="true">♡</span>
+          </div>
+          <div class="ribbon-tail right" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SECCIÓN SOBRE ROSA ABIERTO CON FOTO Y MOÑO -->
+    <section class="photo-envelope-section has-section-smoke" data-purpose="photo-invitation">
+      <div class="section-cloud-mist envelope-mist" aria-hidden="true"></div>
+      <div class="open-envelope-stage">
+        <!-- Solapa superior abierta detrás de la foto -->
+        <div class="envelope-top-flap-open" aria-hidden="true"></div>
+
+        <!-- Cuerpo del sobre con fotografía de Sofía saliendo -->
+        <div class="envelope-body-box">
+          <div class="envelope-photo-card" title="Toca para ampliar la foto de Sofía">
+            <div class="envelope-photo-inner">
+              <img src="img/foto_niña.jpg" alt="Sofía sonriendo en su primer añito" class="envelope-photo-img" />
+            </div>
+          </div>
+
+          <!-- Solapas delanteras del sobre -->
+          <div class="envelope-front-pocket" aria-hidden="true">
+            <div class="envelope-flap-left"></div>
+            <div class="envelope-flap-right"></div>
+            <div class="envelope-flap-bottom"></div>
+          </div>
+
+          <!-- Moño Rosa y Sello de Corazón Central -->
+          <div class="envelope-bow-seal" title="Ver foto de Sofía">
+            <svg class="bow-ribbon-svg" viewBox="0 0 120 68" fill="none" aria-hidden="true">
+              <path d="M46 34L30 64L42 60L48 66L56 36" fill="#ec4d90" />
+              <path d="M74 34L90 64L78 60L72 66L64 36" fill="#ec4d90" />
+              <path d="M56 30C38 10 14 14 16 32C18 48 40 44 56 32Z" fill="#ff7eb6" stroke="#f43f8a"
+                stroke-width="1.5" />
+              <path d="M64 30C82 10 106 14 104 32C102 48 80 44 64 32Z" fill="#ff7eb6" stroke="#f43f8a"
+                stroke-width="1.5" />
+            </svg>
+            <div class="heart-seal-badge">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="celebrate-heading">¡Acompáñanos a celebrar!</h2>
+    </section>
+
+    <!-- 3. SECCIÓN CALENDARIO (MAYO 2026) -->
+    <section class="calendar-section" data-purpose="calendar-card">
+      <div class="white-soft-card">
+        <div class="birthday-pill-wrap">
+          <div class="birthday-pill">
+            <span class="calendar-mini-icon">23</span>
+            <span class="birthday-pill-text">Mi Cumpleaños</span>
+          </div>
+        </div>
+
+        <div class="calendar-month-bar">
+          <span class="month-arrow" aria-hidden="true">◄</span>
+          <span class="month-label">Mayo 2026</span>
+          <span class="month-arrow" aria-hidden="true">►</span>
+        </div>
+
+        <div class="calendar-weekdays">
+          <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span>
+        </div>
+
+        <div class="calendar-days">
+          <span class="empty-day">0</span>
+          <span class="empty-day">0</span>
+          <span class="empty-day">0</span>
+          <span class="empty-day">0</span>
+          <span>1</span>
+          <span>2</span>
+          <span>3</span>
+
+          <span>4</span>
+          <span>5</span>
+          <span>6</span>
+          <span>7</span>
+          <span>8</span>
+          <span>9</span>
+          <span>10</span>
+
+          <span>11</span>
+          <span>12</span>
+          <span>13</span>
+          <span>14</span>
+          <span>15</span>
+          <span>16</span>
+          <span>17</span>
+
+          <span>18</span>
+          <span>19</span>
+          <span>20</span>
+          <span>21</span>
+          <span>22</span>
+          <div class="calendar-day-highlight" title="¡Cumpleaños de Sofía!">
+            <span class="calendar-day-circle">23</span>
+            <span class="calendar-day-heart" aria-hidden="true">❤</span>
+          </div>
+          <span>24</span>
+
+          <span>25</span>
+          <span>26</span>
+          <span>27</span>
+          <span>28</span>
+          <span>29</span>
+          <span>30</span>
+          <span>31</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECCIÓN CUENTA REGRESIVA ("Falta poco...") -->
+    <section class="countdown-section" data-purpose="countdown-timer">
+      <div class="white-soft-card">
+        <div class="countdown-header">
+          <div class="countdown-clock-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2"></path>
+            </svg>
+          </div>
+          <span class="countdown-title">Falta poco...</span>
+        </div>
+
+        <div class="countdown-boxes-grid">
+          <div class="countdown-purple-box">
+            <span class="countdown-num" id="countdown-days">12</span>
+            <span class="countdown-label">Días</span>
+          </div>
+          <div class="countdown-purple-box">
+            <span class="countdown-num" id="countdown-hours">08</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <div class="countdown-purple-box">
+            <span class="countdown-num" id="countdown-seconds">05</span>
+            <span class="countdown-label">Seg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN HORA Y LUGAR (2 TARJETAS LADO A LADO) -->
+    <section class="details-grid-section" data-purpose="event-time-and-location">
+      <div class="detail-card">
+        <div class="detail-icon-circle" aria-hidden="true">
+          <svg fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 2"></path>
+          </svg>
+        </div>
+        <span class="detail-label-italic">Hora</span>
+        <span class="detail-time-value">4:00 p.m.</span>
+      </div>
+
+      <a id="venue-map-card" href="https://maps.google.com/?q=Salon+de+Eventos+Pequenos+Estrellas" target="_blank"
+        rel="noopener noreferrer" class="detail-card" title="Ver ubicación en Google Maps">
+        <div class="detail-header-inline">
+          <div class="detail-icon-circle" style="margin-bottom: 0; width: 30px; height: 30px;" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width: 18px; height: 18px;">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z">
+              </path>
+            </svg>
+          </div>
+          <span class="detail-label-italic">Lugar</span>
+        </div>
+        <span class="detail-place-value">
+          Salón de Eventos<br />Pequeños Estrellas
+        </span>
+        <span class="detail-map-hint">Ver mapa 📍</span>
+      </a>
+    </section>
+
+    <!-- 6. SECCIÓN MASCOTA GATITO SONRIENTE -->
+    <section class="mascot-cat-section has-section-smoke" data-purpose="mascot-cat">
+      <div class="cat-wrapper">
+        <div class="drawing-smoke-aura cat-aura" aria-hidden="true"></div>
+        <img src="img/gato.png" alt="Gatito sonriente festivo" class="cat-img" />
+        <div class="drawing-cloud-smoke cat-smoke" aria-hidden="true">
+          <span class="smoke-puff puff-left"></span>
+          <span class="smoke-puff puff-center"></span>
+          <span class="smoke-puff puff-right"></span>
+        </div>
+        <span class="cat-floating-heart" aria-hidden="true">♡</span>
+      </div>
+    </section>
+
+    <!-- 7. SECCIÓN RSVP (FORMULARIO Y BOTÓN WHATSAPP) -->
+    <section class="rsvp-section has-section-smoke" id="rsvp" data-purpose="rsvp-form-container">
+      <div class="section-cloud-mist rsvp-mist" aria-hidden="true"></div>
+      <h2 class="rsvp-big-heading">RSVP</h2>
+
+      <div class="rsvp-card">
+        <p class="rsvp-subtitle">Por favor confirma antes de...</p>
+
+        <form id="rsvp-form" class="rsvp-form" data-purpose="rsvp-inputs">
+          <div class="rsvp-field-group">
+            <label class="rsvp-field-label" for="guest-attending">¿Asistirás?</label>
+            <div class="rsvp-select-wrap">
+              <select id="guest-attending" class="rsvp-select">
+                <option value="">¿Asistirás?</option>
+                <option value="si">¡Sí, ahí estaré! 🎉</option>
+                <option value="no">Lo siento, no podré ir 😢</option>
+              </select>
+              <span class="rsvp-select-arrow" aria-hidden="true">▼</span>
+            </div>
+          </div>
+
+          <div class="rsvp-field-group">
+            <label class="rsvp-field-label" for="guest-name">Tu nombre</label>
+            <input id="guest-name" type="text" class="rsvp-input" placeholder="Tu nombre" />
+          </div>
+
+          <div class="rsvp-field-group">
+            <label class="rsvp-field-label" for="guest-message">Mensaje</label>
+            <textarea id="guest-message" class="rsvp-textarea" rows="3" placeholder="Mensaje"></textarea>
+          </div>
+        </form>
+      </div>
+
+      <button id="whatsapp-rsvp-btn" type="button" class="whatsapp-confirm-btn"
+        aria-label="Confirmar Asistencia por WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M12.031 2C6.502 2 2.012 6.486 2.012 12.01c0 1.908.535 3.712 1.547 5.275L2 22l4.89-1.523c1.51.874 3.242 1.34 5.141 1.34 5.529 0 10.02-4.486 10.02-10.007C22.051 6.486 17.56 2 12.031 2zm5.786 14.288c-.244.686-1.42 1.31-1.956 1.374-.51.06-1.156.09-3.71-.97-3.266-1.353-5.344-4.66-5.508-4.877-.162-.218-1.317-1.753-1.317-3.344 0-1.59.833-2.373 1.13-2.695.297-.322.65-.403.868-.403.218 0 .436.002.628.012.203.01.474-.078.74.56.27.65.922 2.253 1.003 2.417.081.163.136.353.027.57-.109.217-.163.353-.326.543-.163.19-.344.425-.49.57-.164.164-.334.343-.144.668.19.327.846 1.393 1.814 2.255 1.246 1.109 2.296 1.453 2.623 1.616.326.163.517.136.707-.082.19-.217.815-.95 1.033-1.276.217-.326.435-.272.733-.163.298.109 1.897.896 2.223 1.06.326.163.543.244.624.38.082.136.082.788-.162 1.474z">
+          </path>
+        </svg>
+        <span>Confirmar Asistencia</span>
+      </button>
+    </section>
+
+    <!-- 8. SECCIÓN PAPÁS, "¡TE ESPERAMOS!" E ILUSTRACIÓN DE MICRÓFONOS -->
+    <section class="closing-section" data-purpose="parents-footer">
+      <div class="parents-tiered-badge">
+        <div class="parents-top-pill">
+          <span class="heart-outline" aria-hidden="true">♡</span>
+          <span>Mis papás:</span>
+        </div>
+        <div class="parents-bottom-pill">
+          Carla Morales y Diego Vargas
+        </div>
+      </div>
+
+      <h3 class="te-esperamos-title">¡Te esperamos!</h3>
+
+      <div class="microphones-wrapper">
+        <div class="drawing-smoke-aura mic-aura" aria-hidden="true"></div>
+        <img src="img/microfono.png" alt="Micrófonos y luces de concierto K-Pop" class="microphones-img" />
+        <div class="drawing-cloud-smoke mic-smoke" aria-hidden="true">
+          <span class="smoke-puff puff-left"></span>
+          <span class="smoke-puff puff-center"></span>
+          <span class="smoke-puff puff-right"></span>
+          <span class="smoke-puff puff-bottom-glow"></span>
+        </div>
+      </div>
+
+      <p class="closing-watermark">Sofía • 1er Añito • Mayo 2026</p>
+    </section>
+
+    <!-- PIE DE PÁGINA BIZFLOW -->
+    <footer class="bizflow-footer"
+      style="width: 100%; background: rgba(38, 12, 62, 0.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-top: 1px solid rgba(255, 255, 255, 0.14); padding: 0.95rem 1rem; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.45rem; position: relative; z-index: 10;"
+      aria-label="BizFlow">
+
+      <a href="https://wa.me/?text=Hola%20BizFlow%2C%20quisiera%20cotizar%20una%20invitaci%C3%B3n%20digital"
+        target="_blank" rel="noopener noreferrer" title="BizFlow" style="display: inline-block;">
+        <img src="img/Bizflow_logo.png" alt="BizFlow"
+          style="height: 22px; width: auto; max-width: 125px; object-fit: contain; display: block; opacity: 0.92;" />
+      </a>
+
+      <div
+        style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; flex-wrap: wrap; font-family: var(--font-sans); font-size: 0.8rem; color: rgba(255, 255, 255, 0.9);">
+        <span>¿Quieres una invitación como esta?</span>
+        <a href="https://wa.me/?text=Hola%20BizFlow%2C%20quisiera%20cotizar%20una%20invitaci%C3%B3n%20digital"
+          target="_blank" rel="noopener noreferrer"
+          style="font-weight: 800; font-size: 0.78rem; color: #ff8ec2; text-decoration: underline;">
+          <span>Contáctanos</span>
+        </a>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Botón Flotante de Música -->
+  <button id="floating-music-btn" class="floating-music-btn is-paused" type="button"
+    aria-label="Pausar o reproducir música" title="Reproducir música">
+    <img src="iconos/music.gif" alt="Música de cumpleaños" />
+  </button>
+  <audio id="wedding-music" preload="auto" loop>
+    <source src="music/cancion_boda.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Visor Lightbox para la Foto de Sofía -->
+  <div id="gallery-lightbox" class="hidden" role="dialog" aria-modal="true" aria-label="Visualizador de foto">
+    <button id="lightbox-close" type="button" aria-label="Cerrar visor">&times;</button>
+    <img id="lightbox-img" src="" alt="Sofía - Mi primer añito" />
+  </div>
+
+  <!-- Toast Notification Flotante -->
+  <div id="copy-toast" class="toast-notification" role="status" aria-live="polite">
+    <span>✨ ¡Confirmación lista!</span>
+  </div>
+
+  <!-- Scripts Modulares -->
+  <script src="js/config.js"></script>
+  <script src="js/envelope.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/rsvp.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/invitation.js"></script>
+</body>
+
+</html>

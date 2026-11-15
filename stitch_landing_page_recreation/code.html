@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Invitación Sofía - Mi Primer Añito</title>
+<!-- Tailwind CSS v3 CDN with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Poppins, Dancing Script & Nunito -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;family=Nunito:wght@400;600;700;800;900&amp;family=Outfit:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              purple: '#4c2674',
+              softPurple: '#6b3e9a',
+              lavenderBg: '#f2eafb',
+              cardBg: '#ffffff',
+              accentPink: '#ea528e',
+              brightPink: '#ff498b',
+              waGreen: '#1fc45b',
+              subtleBorder: '#e6d8f5'
+            }
+          },
+          fontFamily: {
+            sans: ['Nunito', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+            script: ['Dancing Script', 'cursive']
+          },
+          boxShadow: {
+            'soft': '0 8px 24px -4px rgba(120, 80, 160, 0.12), 0 2px 6px -1px rgba(120, 80, 160, 0.08)',
+            'card': '0 10px 28px -6px rgba(100, 50, 150, 0.15)',
+            'pink-glow': '0 4px 15px rgba(234, 82, 142, 0.35)'
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: CustomStyles -->
+<style data-purpose="envelope-and-decorations">
+    /* Subtle background shimmer */
+    .bg-invitation {
+      background: radial-gradient(circle at 50% 15%, #ffffff 0%, #f4edfc 40%, #eddcf9 100%);
+    }
+
+    /* Envelope styling container */
+    .envelope-container {
+      position: relative;
+      perspective: 800px;
+    }
+
+    /* Envelope paper background */
+    .envelope-base {
+      background: linear-gradient(180deg, #fcd8e6 0%, #f8bed5 100%);
+      box-shadow: 0 10px 25px rgba(214, 114, 158, 0.25);
+    }
+
+    /* Envelope fold triangle effect */
+    .envelope-fold {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 60%;
+      background: linear-gradient(to top right, #f6b3cf 49%, #f9c7dd 51%);
+      clip-path: polygon(0% 100%, 100% 100%, 100% 30%, 50% 0%, 0% 30%);
+      opacity: 0.9;
+    }
+    
+    /* Elegant ribbon banner */
+    .banner-ribbon {
+      background: linear-gradient(135deg, #ffffff 0%, #faeef8 100%);
+      border: 1.5px solid #f0d5ed;
+      box-shadow: 0 4px 12px rgba(140, 75, 175, 0.15);
+    }
+  </style>
+<!-- END: CustomStyles -->
+</head>
+<body class="bg-slate-900 text-slate-800 antialiased flex justify-center items-center min-h-screen p-0 sm:py-6">
+<!-- BEGIN: MobileDeviceWrapper -->
+<!-- Container sized perfectly for an iOS mobile screen format -->
+<main class="w-full max-w-[430px] bg-invitation min-h-screen sm:min-h-0 sm:rounded-[44px] shadow-2xl overflow-hidden relative border-0 sm:border-[8px] sm:border-purple-200/50 flex flex-col items-center">
+<!-- Top Glow Accent -->
+<div class="absolute -top-24 left-1/2 -translate-x-1/2 w-80 h-80 bg-pink-300/30 rounded-full blur-3xl pointer-events-none"></div>
+<!-- BEGIN: HeroSection -->
+<section class="w-full relative pt-2 px-4 flex flex-col items-center text-center z-10" data-purpose="hero-header">
+<!-- Stars & sparkles decoration layer -->
+<div class="w-full relative mb-1">
+<div class="absolute left-4 top-2 text-pink-400 text-sm animate-pulse">★</div>
+<div class="absolute right-6 top-4 text-purple-400 text-base animate-pulse">✦</div>
+<!-- K-Pop Idols Illustration -->
+<div class="w-full max-w-[340px] mx-auto filter drop-shadow-md">
+<img alt="K-Pop Girls Trio" class="w-full h-auto object-contain mx-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxbe1FcNS6RawvN7T2fEEbBXYAg1mypBGAOYe00ZvHV_SFQeTU43PeJVdTrYZDiaVW_dq38q7YXL21I17oMiGW4TYoLJqabXLwaUnAGALC8Kbh6hg5R3Yo7gThQp4pJNuq_w9C3gm7EjTdvfoFSMSCliOK_cIHeKdDWN-DzBg0vaTn2135LJnrUT-wVSp5F5932l0eVGytP2dIg3xBZNc-BWTUW8i1n_UaVK70EjW0yz8SlaMNUOLo"/>
+</div>
+</div>
+<!-- Crown & Name Badge -->
+<div class="relative -mt-6 flex flex-col items-center">
+<!-- Crown Icon -->
+<div class="text-pink-500 mb-[-10px] transform hover:scale-110 transition duration-300">
+<svg class="w-9 h-9 fill-current drop-shadow-sm text-pink-400" viewbox="0 0 24 24">
+<path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"></path>
+</svg>
+</div>
+<!-- Name "Sofía" -->
+<h1 class="font-display font-extrabold text-[52px] leading-tight text-brand-purple tracking-tight drop-shadow-sm">
+          Sofía
+        </h1>
+<!-- Subtitle Ribbon "¡Mi primer añito!" -->
+<div class="banner-ribbon px-6 py-1.5 rounded-full flex items-center space-x-2 -mt-1 mb-5">
+<span class="text-pink-500 text-sm">♡</span>
+<p class="font-display font-black text-brand-purple text-lg tracking-wide uppercase">
+            ¡Mi primer añito!
+          </p>
+<span class="text-pink-500 text-sm">♡</span>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: InvitationEnvelopeSection -->
+<section class="w-full px-6 mb-6 flex flex-col items-center" data-purpose="photo-invitation">
+<div class="w-full max-w-[320px] envelope-container">
+<!-- Outer Envelope Base -->
+<div class="envelope-base rounded-2xl pt-4 pb-7 px-4 border-2 border-pink-200/80 relative flex flex-col items-center">
+<!-- Photo Inside Frame (Polaroid / Photo Card Style) -->
+<div class="w-[84%] bg-white p-2 rounded-xl shadow-md rotate-[-2deg] transition-transform hover:rotate-0 duration-300">
+<div class="aspect-[4/3] w-full rounded-lg overflow-hidden bg-rose-50 border border-pink-100 relative">
+<img alt="Sofía sonriendo en su primer año" class="w-full h-full object-cover object-top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBffAn7cWmxk0ZGcj9fg5mdSV3rhSN1IE38KcVDntq8HjTpJc9TILAUJZkKIoQCh5wuxgfY0Qd2QiipGriDMUiB9F4oKoKO4k35h7Bb3aOaIZRdZCz1-WJZ2QjZwF8kiKHttMjnxiNGFLFKAYGH0HZkhn7zbS4knhFV1TeqmrsapVPSLqu4Rq6oGuCAmBmEhIWezVCJtsp4f4VBqeevDsqEV5T14CKL0hvUqSLzROdlvTMOT134nc9d"/>
+</div>
+</div>
+<!-- Bottom Envelope Fold Flap -->
+<div class="envelope-fold rounded-b-2xl pointer-events-none"></div>
+<!-- Heart Wax Seal Button -->
+<div class="absolute bottom-2 z-10 w-11 h-11 bg-gradient-to-tr from-pink-500 to-rose-400 rounded-full flex items-center justify-center shadow-pink-glow border-2 border-white cursor-pointer active:scale-95 transition-transform">
+<svg class="w-5 h-5 text-white fill-current" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" fill-rule="evenodd"></path>
+</svg>
+</div>
+</div>
+</div>
+<!-- Invitation Subtitle -->
+<h2 class="font-display font-extrabold text-2xl text-brand-purple mt-6 italic tracking-tight text-center">
+        ¡Acompáñanos a celebrar!
+      </h2>
+</section>
+<!-- END: InvitationEnvelopeSection -->
+<!-- BEGIN: CalendarSection -->
+<section class="w-full px-5 mb-5" data-purpose="calendar-card">
+<div class="bg-brand-cardBg rounded-3xl p-5 shadow-soft border border-brand-subtleBorder/70">
+<!-- Header Pill: Mi Cumpleaños -->
+<div class="flex justify-center -mt-8 mb-3">
+<div class="bg-gradient-to-r from-brand-purple to-brand-softPurple text-white px-5 py-1.5 rounded-full flex items-center space-x-2 shadow-md">
+<div class="bg-white/20 px-1.5 py-0.5 rounded text-xs font-bold font-mono">23</div>
+<span class="text-sm font-bold tracking-wide">Mi Cumpleaños</span>
+</div>
+</div>
+<!-- Month Navigation -->
+<div class="flex items-center justify-between px-3 mb-3">
+<button aria-label="Mes anterior" class="text-brand-purple hover:bg-purple-50 p-1.5 rounded-full" type="button">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"></path></svg>
+</button>
+<span class="font-extrabold text-brand-purple text-lg">Mayo 2026</span>
+<button aria-label="Mes siguiente" class="text-brand-purple hover:bg-purple-50 p-1.5 rounded-full" type="button">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path></svg>
+</button>
+</div>
+<!-- Days of Week Headers -->
+<div class="grid grid-cols-7 text-center font-bold text-xs text-brand-purple/70 mb-2">
+<span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span>
+</div>
+<!-- Calendar Dates Grid -->
+<div class="grid grid-cols-7 text-center text-sm font-bold text-slate-700 gap-y-2">
+<span class="text-transparent">0</span>
+<span class="text-transparent">0</span>
+<span class="text-transparent">0</span>
+<span class="text-transparent">0</span>
+<span class="p-1">1</span>
+<span class="p-1">2</span>
+<span class="p-1">3</span>
+<span class="p-1">4</span>
+<span class="p-1">5</span>
+<span class="p-1">6</span>
+<span class="p-1">7</span>
+<span class="p-1">8</span>
+<span class="p-1">9</span>
+<span class="p-1">10</span>
+<span class="p-1">11</span>
+<span class="p-1">12</span>
+<span class="p-1">13</span>
+<span class="p-1">14</span>
+<span class="p-1">15</span>
+<span class="p-1">16</span>
+<span class="p-1">17</span>
+<span class="p-1">18</span>
+<span class="p-1">19</span>
+<span class="p-1">20</span>
+<span class="p-1">21</span>
+<span class="p-1">22</span>
+<!-- Highlighted Birthday Date (23 Mayo) -->
+<span class="relative flex items-center justify-center">
+<span class="w-8 h-8 rounded-full bg-gradient-to-tr from-brand-accentPink to-pink-500 text-white flex items-center justify-center font-extrabold shadow-pink-glow">
+              23
+            </span>
+<span class="absolute -top-1 -right-1 text-pink-500 text-[10px]">❤</span>
+</span>
+<span class="p-1">24</span>
+<span class="p-1">25</span>
+<span class="p-1">26</span>
+<span class="p-1">27</span>
+<span class="p-1">28</span>
+<span class="p-1">29</span>
+<span class="p-1">30</span>
+<span class="p-1">31</span>
+</div>
+</div>
+</section>
+<!-- END: CalendarSection -->
+<!-- BEGIN: CountdownSection -->
+<section class="w-full px-5 mb-4" data-purpose="countdown-timer">
+<div class="bg-brand-cardBg rounded-3xl p-4 shadow-soft border border-brand-subtleBorder/70 text-center">
+<!-- Title with Clock -->
+<div class="flex items-center justify-center space-x-2 text-brand-purple mb-3">
+<svg class="w-5 h-5 text-brand-purple" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M12 6v6l4 2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span class="font-extrabold text-lg">Falta poco...</span>
+</div>
+<!-- 3 Boxes: Días, Horas, Seg -->
+<div class="grid grid-cols-3 gap-3">
+<!-- Days Box -->
+<div class="bg-brand-softPurple text-white rounded-2xl py-2 flex flex-col items-center shadow-inner">
+<span class="text-2xl font-black leading-tight" id="countdown-days">12</span>
+<span class="text-xs font-semibold text-purple-200">Días</span>
+</div>
+<!-- Hours Box -->
+<div class="bg-brand-softPurple text-white rounded-2xl py-2 flex flex-col items-center shadow-inner">
+<span class="text-2xl font-black leading-tight" id="countdown-hours">08</span>
+<span class="text-xs font-semibold text-purple-200">Horas</span>
+</div>
+<!-- Seconds Box -->
+<div class="bg-brand-softPurple text-white rounded-2xl py-2 flex flex-col items-center shadow-inner">
+<span class="text-2xl font-black leading-tight" id="countdown-seconds">05</span>
+<span class="text-xs font-semibold text-purple-200">Seg</span>
+</div>
+</div>
+</div>
+</section>
+<!-- END: CountdownSection -->
+<!-- BEGIN: EventDetailsSection -->
+<!-- Two side-by-side cards: Hora & Lugar -->
+<section class="w-full px-5 mb-5 grid grid-cols-2 gap-3" data-purpose="event-time-and-location">
+<!-- Time Card -->
+<div class="bg-brand-cardBg rounded-3xl p-4 shadow-soft border border-brand-subtleBorder/70 flex flex-col items-center text-center justify-center">
+<div class="w-9 h-9 rounded-full bg-purple-100 flex items-center justify-center text-brand-purple mb-1">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<span class="text-xs font-bold text-brand-purple/70 italic mb-0.5">Hora</span>
+<span class="text-lg font-black text-brand-purple leading-tight">4:00 p.m.</span>
+</div>
+<!-- Location Card -->
+<div class="bg-brand-cardBg rounded-3xl p-4 shadow-soft border border-brand-subtleBorder/70 flex flex-col items-center text-center justify-center">
+<div class="w-9 h-9 rounded-full bg-purple-100 flex items-center justify-center text-brand-purple mb-1">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"></path>
+</svg>
+</div>
+<span class="text-xs font-bold text-brand-purple/70 italic mb-0.5">Lugar</span>
+<span class="text-sm font-extrabold text-brand-purple leading-snug">
+          Salón de Eventos Pequeños Estrellas
+        </span>
+</div>
+</section>
+<!-- END: EventDetailsSection -->
+<!-- BEGIN: CuteCatSection -->
+<section class="w-full px-8 flex justify-center -mb-2 relative z-10" data-purpose="mascot-cat">
+<div class="w-40 filter drop-shadow-md">
+<img alt="Gatito sonriente festivo" class="w-full h-auto object-contain hover:scale-105 transition duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDbtglMWS25IZRHCJHA17JsdvEue-tKOa7fD8nklOoZ4YC9O2TtmhcHL6m2kqZQDuChh9kUlu6e8ICpD2ffUktAVHCXugwmfjxv3nu4XEpNwPQBl8ye9EqBk82c_29UBd-JGfiPegKBjfowd6U4w_x9R1i0efIPAyxE-zd8RWLRws0kXvqQcv8BCCYO3gmu9mI_E6pLjcWGiqXgLfoZd060AnJGmrA9b3dutHx6HW4wOaBuMaa13Ja"/>
+</div>
+</section>
+<!-- END: CuteCatSection -->
+<!-- BEGIN: RSVPSection -->
+<section class="w-full px-5 mb-5 z-20" data-purpose="rsvp-form-container">
+<div class="bg-brand-cardBg rounded-3xl p-6 shadow-card border border-brand-subtleBorder/80">
+<!-- RSVP Main Title -->
+<h2 class="text-center font-display font-black text-4xl text-brand-purple tracking-tight mb-1">
+          RSVP
+        </h2>
+<p class="text-center text-xs font-semibold text-brand-purple/70 mb-5">
+          Por favor confirma antes de...
+        </p>
+<!-- Form fields with cute rounded styling -->
+<form class="space-y-4" data-purpose="rsvp-inputs" onsubmit="event.preventDefault();">
+<!-- Attendance Dropdown -->
+<div class="space-y-1">
+<label class="block text-xs font-bold text-brand-purple px-1">¿Asistirás?</label>
+<div class="relative">
+<select class="w-full bg-[#f6effd] border border-purple-200/80 rounded-2xl py-3 px-4 text-sm font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-purple/30 appearance-none">
+<option value="">¿Asistirás?</option>
+<option value="si">¡Sí, ahí estaré! 🎉</option>
+<option value="no">Lo siento, no podré ir 😢</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-4 flex items-center text-brand-purple">
+<svg class="w-4 h-4 fill-current" viewbox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"></path></svg>
+</div>
+</div>
+</div>
+<!-- Name Input -->
+<div class="space-y-1">
+<label class="block text-xs font-bold text-brand-purple px-1">Tu nombre</label>
+<input class="w-full bg-[#f6effd] border border-purple-200/80 rounded-2xl py-3 px-4 text-sm font-semibold text-slate-700 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-purple/30" placeholder="Tu nombre" type="text"/>
+</div>
+<!-- Message Textarea -->
+<div class="space-y-1">
+<label class="block text-xs font-bold text-brand-purple px-1">Mensaje</label>
+<textarea class="w-full bg-[#f6effd] border border-purple-200/80 rounded-2xl py-3 px-4 text-sm font-semibold text-slate-700 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-purple/30 resize-none" placeholder="Mensaje" rows="3"></textarea>
+</div>
+</form>
+</div>
+<!-- WhatsApp Confirm Button -->
+<div class="mt-4">
+<a class="w-full bg-brand-waGreen hover:bg-[#1ab452] active:scale-[0.98] transition-all duration-200 text-white font-extrabold text-base py-3.5 px-6 rounded-full flex items-center justify-center space-x-3 shadow-lg shadow-green-500/30" href="https://wa.me/?text=Hola!%20Confirmo%20mi%20asistencia%20al%20cumpleaños%20de%20Sofía" target="_blank">
+<!-- WhatsApp Icon -->
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24">
+<path d="M12.031 2C6.502 2 2.012 6.486 2.012 12.01c0 1.908.535 3.712 1.547 5.275L2 22l4.89-1.523c1.51.874 3.242 1.34 5.141 1.34 5.529 0 10.02-4.486 10.02-10.007C22.051 6.486 17.56 2 12.031 2zm5.786 14.288c-.244.686-1.42 1.31-1.956 1.374-.51.06-1.156.09-3.71-.97-3.266-1.353-5.344-4.66-5.508-4.877-.162-.218-1.317-1.753-1.317-3.344 0-1.59.833-2.373 1.13-2.695.297-.322.65-.403.868-.403.218 0 .436.002.628.012.203.01.474-.078.74.56.27.65.922 2.253 1.003 2.417.081.163.136.353.027.57-.109.217-.163.353-.326.543-.163.19-.344.425-.49.57-.164.164-.334.343-.144.668.19.327.846 1.393 1.814 2.255 1.246 1.109 2.296 1.453 2.623 1.616.326.163.517.136.707-.082.19-.217.815-.95 1.033-1.276.217-.326.435-.272.733-.163.298.109 1.897.896 2.223 1.06.326.163.543.244.624.38.082.136.082.788-.162 1.474z"></path>
+</svg>
+<span class="tracking-wide">Confirmar Asistencia</span>
+</a>
+</div>
+</section>
+<!-- END: RSVPSection -->
+<!-- BEGIN: ParentsAndFooterSection -->
+<section class="w-full px-5 pb-8 flex flex-col items-center text-center relative" data-purpose="parents-footer">
+<!-- Parents Capsule Badge -->
+<div class="border border-brand-purple/40 bg-white/70 backdrop-blur-sm rounded-full py-2 px-6 mb-4 max-w-sm flex items-center space-x-2 shadow-sm">
+<span class="text-pink-500 text-xs">♡</span>
+<span class="font-extrabold text-brand-purple text-xs sm:text-sm">
+          Mis papás: <span class="font-bold text-slate-700">Carla Morales y Diego Vargas</span>
+</span>
+</div>
+<!-- "¡Te esperamos!" Final Message -->
+<h3 class="font-display font-extrabold text-3xl text-brand-purple tracking-tight mb-4">
+        ¡Te esperamos!
+      </h3>
+<!-- Concert Microphones & Lightsticks Graphic -->
+<div class="w-64 max-w-xs mt-1 filter drop-shadow">
+<img alt="Micrófonos y luces de concierto K-Pop" class="w-full h-auto object-contain mx-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrCxjKdfZxU6Myy0n3ky4eFhiz1VzQJTsI-ku6dnT0xvrQ56Wcj6zpeEFgzzKf8PuPND75qDp2j3IdxMUypu-Vq9JerEkGI4z8JYQdyxrpvHCiNhdbNivkBotMBHyt-89u5qBAfu8M09I3UbLxCmxbYDXm3IYvNmGWGIwP4rwoxa2bP5sFTK6KSpEHWk57Kicwie3l8E_UGIHdTH8Fy0wRZgQKvTwKDfqv0Stag4vZZkAl4m9ZGAIX"/>
+</div>
+<!-- Subtle bottom copyright/watermark -->
+<p class="text-[11px] font-bold text-brand-purple/40 mt-6 uppercase tracking-widest">
+        Sofía • 1er Añito • Mayo 2026
+      </p>
+</section>
+<!-- END: ParentsAndFooterSection -->
+</main>
+<!-- END: MobileDeviceWrapper -->
+<!-- BEGIN: InteractiveScripts -->
+<script data-purpose="countdown-clock">
+    // Live ticking countdown logic for real-time interactivity
+    (function initCountdown() {
+      // Set target to May 23, 2026 at 4:00 PM
+      const targetDate = new Date('May 23, 2026 16:00:00').getTime();
+      
+      const daysEl = document.getElementById('countdown-days');
+      const hoursEl = document.getElementById('countdown-hours');
+      const secondsEl = document.getElementById('countdown-seconds');
+
+      function updateTimer() {
+        const now = new Date().getTime();
+        const difference = targetDate - now;
+
+        if (difference > 0) {
+          const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+          const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+          const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+          if (daysEl) daysEl.textContent = String(days).padStart(2, '0');
+          if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+          if (secondsEl) secondsEl.textContent = String(seconds).padStart(2, '0');
+        }
+      }
+
+      updateTimer();
+      setInterval(updateTimer, 1000);
+    })();
+  </script>
+<!-- END: InteractiveScripts -->
+</body></html>

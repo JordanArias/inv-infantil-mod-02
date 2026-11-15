@@ -1,0 +1,28 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales y respaldos
+*.tmp
+*.temp
+*.log
+*.bak
+*.old
+*.zip
+*.rar
+
+# Dependencias y compilación
+node_modules/
+dist/
+build/
+
+# Variables de entorno
+.env
+.env.*
