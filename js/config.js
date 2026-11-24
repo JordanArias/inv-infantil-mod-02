@@ -13,19 +13,19 @@ const INVITATION_CONFIG = {
     edadTexto: "¡Mi primer añito!",
     subtituloInvitacion: "¡Acompáñanos a celebrar!",
     monograma: "S",
-    fechaCorta: "23.05.2026"
+    fechaCorta: "24.11.2026"
   },
   fecha: {
-    diaSemana: "Sábado",
-    diaNumero: 23,
-    mesNombre: "Mayo",
-    mesNumero: 5,
+    diaSemana: "Martes",
+    diaNumero: 24,
+    mesNombre: "Noviembre",
+    mesNumero: 11,
     anio: 2026,
-    fechaTexto: "23 de Mayo de 2026",
-    horaTexto: "4:00 p.m.",
+    fechaTexto: "24 de Noviembre de 2026",
+    horaTexto: "5:00 p.m.",
     // Fecha y hora en formato ISO para la cuenta regresiva en vivo
-    fechaHoraISO: "2026-05-23T16:00:00",
-    fechaFinISO: "2026-05-23T21:00:00"
+    fechaHoraISO: "2026-11-24T17:00:00",
+    fechaFinISO: "2026-11-24T22:00:00"
   },
   lugar: {
     titulo: "Lugar",

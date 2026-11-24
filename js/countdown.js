@@ -7,7 +7,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
   const configDate =
-    window.INVITATION_CONFIG?.fecha?.fechaHoraISO || "2026-05-23T16:00:00";
+    window.INVITATION_CONFIG?.fecha?.fechaHoraISO || "2026-11-24T17:00:00";
   const targetDate = new Date(configDate);
 
   const daysEl =
@@ -17,18 +17,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const secondsEl =
     document.getElementById("countdown-seconds") || document.getElementById("seconds");
 
+  let timerId = null;
+
   function updateCountdown() {
     const now = new Date();
-    let diff = targetDate.getTime() - now.getTime();
+    const diff = targetDate.getTime() - now.getTime();
 
-    // Si la fecha ya pasó respecto al reloj del sistema, proyectar hacia adelante
-    // para mantener el efecto demostrativo en vivo de los números
     if (diff <= 0) {
-      const nextTarget = new Date(now.getFullYear(), 4, 23, 16, 0, 0);
-      if (nextTarget <= now) {
-        nextTarget.setFullYear(now.getFullYear() + 1);
-      }
-      diff = nextTarget.getTime() - now.getTime();
+      if (daysEl) daysEl.textContent = "00";
+      if (hoursEl) hoursEl.textContent = "00";
+      if (secondsEl) secondsEl.textContent = "00";
+      if (timerId) clearInterval(timerId);
+      return;
     }
 
     const days = Math.floor(diff / (1000 * 60 * 60 * 24));
@@ -43,5 +43,5 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   updateCountdown();
-  setInterval(updateCountdown, 1000);
+  timerId = setInterval(updateCountdown, 1000);
 });
